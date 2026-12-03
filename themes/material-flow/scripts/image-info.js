@@ -33,28 +33,47 @@ function dimensions(data) {
   return null;
 }
 
+// 檢查檔案版本，讓預覽期間換圖或新增／刪除 AVIF 時能更新快取。
+function fileVersion(filename) {
+  try {
+    const stat = fs.statSync(filename);
+    return stat.isFile() ? [stat.dev, stat.ino, stat.size, stat.mtimeMs, stat.ctimeMs].join(":") : null;
+  } catch (error) {
+    return null;
+  }
+}
+
 // 只讀取 source 內的圖片。外部網址、缺檔或無法解析的檔案一律回傳 null。
 function imageInfo(url) {
   if (typeof url !== "string" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(url)) return null;
-  if (cache.has(url)) return cache.get(url);
+  let cacheKey;
   let result = null;
   try {
     const sourceDir = path.resolve(hexo.source_dir);
     const localPath = decodeURIComponent(url.split(/[?#]/)[0]).replace(/^\/+/, "");
     const filename = path.resolve(sourceDir, localPath);
     if (!filename.startsWith(sourceDir + path.sep)) return null;
+    cacheKey = filename + "\n" + url;
+    const sourceVersion = fileVersion(filename);
+    const avifFile = filename.replace(/\.(png|jpe?g)$/i, ".avif");
+    const avifVersion = avifFile !== filename ? fileVersion(avifFile) : null;
+    const version = sourceVersion + "|" + avifVersion;
+    const cached = cache.get(cacheKey);
+    if (sourceVersion && cached && cached.version === version) return cached.result;
+    cache.delete(cacheKey);
+    if (!sourceVersion) return null;
     const size = dimensions(fs.readFileSync(filename));
     if (size && size.width > 0 && size.height > 0) {
-      const avifFile = filename.replace(/\.(png|jpe?g)$/i, ".avif");
       result = Object.assign({}, size, {
-        avif: avifFile !== filename && fs.existsSync(avifFile) && fs.statSync(avifFile).isFile()
+        avif: avifVersion
           ? url.split(/[?#]/)[0].replace(/\.(png|jpe?g)$/i, ".avif") : null
       });
+      cache.set(cacheKey, { version, result });
     }
   } catch (error) {
+    if (cacheKey) cache.delete(cacheKey);
     // 圖片不是必要依賴；保留原始 img，避免中斷整站產生。
   }
-  cache.set(url, result);
   return result;
 }
 

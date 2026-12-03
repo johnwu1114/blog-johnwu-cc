@@ -135,6 +135,15 @@ addLoadingBarProgress(10);
 		})
 	}
 
+	function setButtonKeyboard() {
+		$(document).on("keydown", '[role="button"]', function (e) {
+			if (e.key === " " || e.key === "Spacebar" || e.keyCode === 32) {
+				e.preventDefault();
+				this.click();
+			}
+		});
+	}
+
 	function setWaves() {
 		Waves.attach(".flat-btn", ["waves-button"]);
 		Waves.attach(".float-btn", ["waves-button", "waves-float"]);
@@ -278,6 +287,7 @@ addLoadingBarProgress(10);
 		setHeaderMenu();
 		setHeaderMenuPhone();
 		setHeaderSearch();
+		setButtonKeyboard();
 		setWaves();
 		setScrollReveal();
 		setTocToggle();
