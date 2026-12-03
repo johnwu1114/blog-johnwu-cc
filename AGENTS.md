@@ -43,7 +43,7 @@ npx hexo list page --config _config.yml,_config.links.yml,_config.release.yml > 
 | --- | --- | --- |
 | 安裝 | `npm install -g hexo-cli && npm install` | — |
 | 本機預覽（含草稿） | `npm start` | `_config.yml`、`_config.links.yml`、`_config.local.yml` |
-| 正式設定預覽（含壓縮） | `npm run preview` | `_config.yml`、`_config.links.yml`、`_config.release.yml` |
+| 正式設定預覽（含壓縮；hexo server 不內嵌 CSS，內嵌只在產站時發生） | `npm run preview` | `_config.yml`、`_config.links.yml`、`_config.release.yml` |
 | 監聽 JS 變更（搭配 hexo server） | `npm run watch` | — |
 | 產生封面圖的 AVIF（只補缺少或過期的） | `npm run images` | — |
 | 重產 `docs/`（壓縮＋清除＋產生） | `npm run deploy` | 同正式設定 |
