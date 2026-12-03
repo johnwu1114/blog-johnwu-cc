@@ -1,7 +1,7 @@
 <section itemprop="author" itemscope itemtype="https://schema.org/Person"
     class="m_widget about">
     <% if(config.avatar) { %>
-        <%- widget_image(url_for(config.avatar), { itemprop: 'image', class: 'avatar waves-image', alt: config.avatar }) %>
+        <%- widget_image(config.avatar, { itemprop: 'image', class: 'avatar waves-image', alt: config.avatar }) %>
     <% } %>
     <div itemprop="name" class="header fa fa-user notranslate">
         <%= config.author %>

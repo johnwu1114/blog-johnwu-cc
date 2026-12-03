@@ -14,7 +14,24 @@ repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 image_dir="${repo_dir}/source/images/b"
 temp_dir=""
 temp_file=""
-trap 'if [[ -n "${temp_file}" ]]; then rm -f "${temp_file}"; rmdir "${temp_dir}"; fi' EXIT
+list_file=""
+# trap 內 set -e 仍有效：先刪清單，再整個刪掉暫存目錄；任一步失敗都不中斷其餘清理，也不改變原本的結束碼。
+cleanup() {
+    if [[ -n "${list_file}" ]]; then
+        rm -f "${list_file}" || true
+    fi
+    if [[ -n "${temp_dir}" ]]; then
+        rm -rf "${temp_dir:?}" || true
+    fi
+}
+trap cleanup EXIT
+
+# 清單先寫進暫存檔再逐筆讀：find 或 node 失敗時 set -e 會中止整支腳本。
+# 不用 process substitution，因為它會吞掉清單來源的失敗，結果只是少處理幾張圖。
+list_file="$(mktemp "${TMPDIR:-/tmp}/optimize-images.XXXXXX")"
+find "${image_dir}" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -print0 > "${list_file}"
+# 頭像取自 _config.yml 的 avatar；獎項只列設定中實際使用的：足夠小就用原圖，其餘使用已產生的縮圖。
+node "${repo_dir}/tools/prepare-sidebar-images.mjs" --list-avif-inputs >> "${list_file}"
 
 # 用 avifenc 保留原尺寸；只重建缺少或過期的 AVIF，並排除 grid／clap 與較大的產物。
 while IFS= read -r -d '' source_file; do
@@ -45,9 +62,6 @@ while IFS= read -r -d '' source_file; do
         echo "已產生 ${target_file}"
     fi
     rmdir "${temp_dir}"
+    temp_dir=""
     temp_file=""
-done < <(
-    find "${image_dir}" "${repo_dir}/source/images/avatar.png" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -print0
-    # 只列設定中實際使用的獎項：足夠小就用原圖，其餘使用已產生的縮圖。
-    node "${repo_dir}/tools/prepare-sidebar-images.mjs" --list-avif-inputs
-)
+done < "${list_file}"

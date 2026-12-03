@@ -24,7 +24,7 @@ Hexo 7 部落格（版本見 `package.json`），文章以繁體中文撰寫，�
 
 新增 FontAwesome 圖示後，執行 `npm run fonts` 重產子集字型與 CSS；產站後執行 `npm run fonts:check -- <產出目錄>` 檢查漏字。移除圖示要縮小子集時，先重產 `docs/`（`docs/` 仍含舊圖示時，盤點會把它留著），跑 `npm run fonts`，再重產一次 `docs/`。
 
-更換頭像（`source/images/avatar.png`）或 `_config.links.yml` 的獎項圖片與 `width` 後，也要跑 `npm run images`：它會產生 2 倍顯示寬的獎項縮圖（`source/images/awards/`，原圖不夠大就直接用原圖），並為縮圖、原圖與頭像產生 AVIF，產物一起 commit。
+更換頭像（`_config.yml` 的 `avatar`）或 `_config.links.yml` 的獎項圖片與 `width` 後，也要跑 `npm run images`：它會產生 2 倍顯示寬的獎項縮圖（`source/images/awards/`，原圖不夠大就直接用原圖；外部網址或非 PNG／JPEG 的獎項圖只警告、沿用原圖），並為縮圖、原圖與頭像產生 AVIF，產物一起 commit。
 
 ## 驗證文章能產生
 
