@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/ironman-day24-asp-net-core-entity-framework-core.html</loc>
+    <loc>https://blog.johnwu.cc/article/ironman-day25-asp-net-core-unit-test-nunit.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/ironman-day25-asp-net-core-unit-test-nunit.html</loc>
+    <loc>https://blog.johnwu.cc/article/ironman-day24-asp-net-core-entity-framework-core.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -92,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/ironman-day22-asp-net-core-signalr.html</loc>
+    <loc>https://blog.johnwu.cc/article/ironman-day20-asp-net-core-caching-redis-session.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -101,7 +101,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/ironman-day20-asp-net-core-caching-redis-session.html</loc>
+    <loc>https://blog.johnwu.cc/article/ironman-day22-asp-net-core-signalr.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -407,6 +407,15 @@
   </url>
   
   <url>
+    <loc>https://blog.johnwu.cc/article/ironman-day23-asp-net-core-upload-download-files.html</loc>
+    
+    <lastmod>2026-11-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.johnwu.cc/article/ironman-day27-asp-net-core-content-security-policy.html</loc>
     
     <lastmod>2026-11-13</lastmod>
@@ -417,15 +426,6 @@
   
   <url>
     <loc>https://blog.johnwu.cc/article/ironman-day28-asp-net-core-response-caching.html</loc>
-    
-    <lastmod>2026-11-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/article/ironman-day23-asp-net-core-upload-download-files.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -497,7 +497,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/c-sharp-access-modifiers-internal.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-optimized-setting.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -506,7 +506,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-optimized-setting.html</loc>
+    <loc>https://blog.johnwu.cc/article/c-sharp-access-modifiers-internal.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -560,15 +560,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-application-lifetime.html</loc>
-    
-    <lastmod>2026-11-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/article/asp-net-core-configuration.html</loc>
     
     <lastmod>2026-11-13</lastmod>
@@ -578,7 +569,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-dependency-injection.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-application-lifetime.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -588,6 +579,15 @@
   
   <url>
     <loc>https://blog.johnwu.cc/article/asp-net-core-enforcing-ssl.html</loc>
+    
+    <lastmod>2026-11-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-dependency-injection.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -623,15 +623,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-3-build-service-provider.html</loc>
-    
-    <lastmod>2026-11-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/article/asp-net-core-3-dependency-injection.html</loc>
     
     <lastmod>2026-11-13</lastmod>
@@ -641,7 +632,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/ai-coding-agent-workshop-02-intermediate-claude.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-3-build-service-provider.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -651,6 +642,15 @@
   
   <url>
     <loc>https://blog.johnwu.cc/article/ai-coding-agent-workshop-03-advanced-claude-codex-gemini.html</loc>
+    
+    <lastmod>2026-11-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/article/ai-coding-agent-workshop-02-intermediate-claude.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -722,7 +722,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/scrum-retrospective-4ls.html</loc>
+    <loc>https://blog.johnwu.cc/article/scrum-retrospective-happiness.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -731,7 +731,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/scrum-retrospective-happiness.html</loc>
+    <loc>https://blog.johnwu.cc/article/scrum-retrospective-4ls.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -830,7 +830,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/jenkins-ansi-color-console-output.html</loc>
+    <loc>https://blog.johnwu.cc/article/java-reverse-engineering.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -839,7 +839,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/java-reverse-engineering.html</loc>
+    <loc>https://blog.johnwu.cc/article/jenkins-ansi-color-console-output.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1001,7 +1001,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/docker-build-asp-net-core-image.html</loc>
+    <loc>https://blog.johnwu.cc/article/docker-dotnet-coverage-report-generator.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1010,7 +1010,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/docker-dotnet-coverage-report-generator.html</loc>
+    <loc>https://blog.johnwu.cc/article/docker-build-asp-net-core-image.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1100,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-angular-4-%E6%95%99%E5%AD%B8-webpack.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-angular-4-%E6%95%99%E5%AD%B8-%E5%BE%9E%E7%84%A1%E5%88%B0%E6%9C%89.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1109,7 +1109,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-angular-4-%E6%95%99%E5%AD%B8-%E5%BE%9E%E7%84%A1%E5%88%B0%E6%9C%89.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-angular-4-%E6%95%99%E5%AD%B8-webpack.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1172,7 +1172,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-3-read-request-response-body.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-3-middleware.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1181,7 +1181,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-3-middleware.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-3-read-request-response-body.html</loc>
     
     <lastmod>2026-11-13</lastmod>
     
@@ -1343,7 +1343,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/index.html</loc>
+    <loc>https://blog.johnwu.cc/search/index.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1352,7 +1352,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/search/index.html</loc>
+    <loc>https://blog.johnwu.cc/tags/index.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1388,7 +1388,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/tfs-build-agent-setup.html</loc>
+    <loc>https://blog.johnwu.cc/article/tfs-browser-prompts-for-credentials.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1397,7 +1397,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/tfs-browser-prompts-for-credentials.html</loc>
+    <loc>https://blog.johnwu.cc/article/tfs-build-agent-setup.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1460,7 +1460,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-response-header.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-routing.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1469,7 +1469,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/article/asp-net-core-routing.html</loc>
+    <loc>https://blog.johnwu.cc/article/asp-net-core-response-header.html</loc>
     
     <lastmod>2026-02-03</lastmod>
     
@@ -1602,7 +1602,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/claude-code/</loc>
+    <loc>https://blog.johnwu.cc/tags/codex/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1617,20 +1617,6 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/context-engineering/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/harness-engineering/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/skills/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1665,7 +1651,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/codex/</loc>
+    <loc>https://blog.johnwu.cc/tags/claude-code/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1693,7 +1679,21 @@
   </url>
   
   <url>
+    <loc>https://blog.johnwu.cc/tags/harness-engineering/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.johnwu.cc/tags/playbook/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/skills/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1715,6 +1715,13 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/angular/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/ie9/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1749,28 +1756,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/ie9/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/lazy-loading/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/localization/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/pipe/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1798,6 +1784,20 @@
   </url>
   
   <url>
+    <loc>https://blog.johnwu.cc/tags/localization/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/pipe/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.johnwu.cc/tags/npm/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1812,7 +1812,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/asp-net-core/</loc>
+    <loc>https://blog.johnwu.cc/tags/unit-test/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1826,7 +1826,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/unit-test/</loc>
+    <loc>https://blog.johnwu.cc/tags/asp-net-core/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1980,13 +1980,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/http-modules/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/gzip/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1994,14 +1987,7 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/iis/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/web-config/</loc>
+    <loc>https://blog.johnwu.cc/tags/http-modules/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2016,6 +2002,20 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/stream/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/iis/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/web-config/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2120,6 +2120,13 @@
   </url>
   
   <url>
+    <loc>https://blog.johnwu.cc/tags/elasticsearch/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.johnwu.cc/tags/logstash/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2128,13 +2135,6 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/grok/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.johnwu.cc/tags/elasticsearch/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2176,14 +2176,14 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/firebase/</loc>
+    <loc>https://blog.johnwu.cc/tags/css/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/css/</loc>
+    <loc>https://blog.johnwu.cc/tags/firebase/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2239,13 +2239,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/swagger/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/cookies/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2253,7 +2246,21 @@
   </url>
   
   <url>
+    <loc>https://blog.johnwu.cc/tags/swagger/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.johnwu.cc/tags/configuration/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/cache/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2274,13 +2281,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/cache/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/nunit/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2295,13 +2295,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/jenkins/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/java/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2310,6 +2303,13 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/reverse-engineering/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/jenkins/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2337,13 +2337,6 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/tags/boolean/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.johnwu.cc/tags/parallel/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2352,6 +2345,13 @@
   
   <url>
     <loc>https://blog.johnwu.cc/tags/json/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.johnwu.cc/tags/boolean/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2647,14 +2647,14 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/categories/jenkins/</loc>
+    <loc>https://blog.johnwu.cc/categories/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/categories/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B/</loc>
+    <loc>https://blog.johnwu.cc/categories/jenkins/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2675,14 +2675,14 @@
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/categories/vs-code/</loc>
+    <loc>https://blog.johnwu.cc/categories/proget/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.johnwu.cc/categories/proget/</loc>
+    <loc>https://blog.johnwu.cc/categories/vs-code/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
