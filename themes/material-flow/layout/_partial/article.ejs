@@ -38,7 +38,7 @@
 	<%- partial("article-header", { post: post }) %>	
 	<section class="article typo">
   	<div itemprop="articleBody" class="article-entry">
-    	<%- post.content %>
+        <%- optimize_images(post.content, { eagerFirst: true }) %>
   	</div>
 
 	<div class="art-item-footer">	

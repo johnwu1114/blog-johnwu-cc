@@ -281,7 +281,7 @@ addLoadingBarProgress(10);
 		setWaves();
 		setScrollReveal();
 		setTocToggle();
-		setVisitsCount();
+		window.runAfterPageLoad(setVisitsCount);
 		setPostList();
 		$(".toc-wrapper").followTo(520, "fixed");
 		$(".article .video-container").fitVids();

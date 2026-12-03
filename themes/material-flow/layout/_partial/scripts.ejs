@@ -13,7 +13,24 @@
   (d.head || d.body).appendChild(s);
 </script>
 <% } %>
-<script id="dsq-count-scr" src="//<%= config.disqus_shortname %>.disqus.com/count.js" async></script>
+<script>
+  (function() {
+    function loadCount() {
+      if (document.getElementById("dsq-count-scr")) return;
+      var script = document.createElement("script");
+      script.id = "dsq-count-scr";
+      script.src = "//<%= config.disqus_shortname %>.disqus.com/count.js";
+      script.async = true;
+      (document.head || document.body).appendChild(script);
+    }
+    function afterLoad() {
+      if (window.requestIdleCallback) window.requestIdleCallback(loadCount, { timeout: 2000 });
+      else setTimeout(loadCount, 0);
+    }
+    if (document.readyState === "complete") afterLoad();
+    else window.addEventListener("load", afterLoad, { once: true });
+  })();
+</script>
 <% } %>
 
 <script>

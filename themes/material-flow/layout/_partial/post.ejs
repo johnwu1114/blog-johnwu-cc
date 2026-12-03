@@ -1,12 +1,14 @@
+<% const firstPost = typeof postIndex !== "undefined" && postIndex === 0; %>
 <article itemscope itemtype="https://schema.org/BlogPosting" 
-  class="post reveal<%= (post.title) ? "" : "no-title" %>">
+  class="post<%= firstPost ? "" : " reveal" %><%= post.title ? "" : " no-title" %>">
   <%- partial("article-header", { post: post }) %>
   <section class="article typo" >
     <div itemprop="description">
       <% if (!/<img src=.*/i.test(post.excerpt) && post.featured_image!=null) { %>
-        <p><img src="<%= post.featured_image %>" alt="<%= post.title %>"></p>
+        <% const image = image_info(post.featured_image); %>
+        <p><% if (image && image.avif) { %><picture><source srcset="<%= image.avif %>" type="image/avif"><% } %><img src="<%= post.featured_image %>" alt="<%= post.title %>"<% if (image) { %> width="<%= image.width %>" height="<%= image.height %>"<% } %><% if (firstPost) { %> fetchpriority="high"<% } else { %> loading="lazy" decoding="async"<% } %>><% if (image && image.avif) { %></picture><% } %></p>
       <% } %>
-      <%- post.excerpt || post.content %>
+      <%- optimize_images(post.excerpt || post.content, { eagerFirst: firstPost }) %>
     <div>
     <% if (post.excerpt) { %>
 	  <div class="readmore">

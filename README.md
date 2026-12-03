@@ -11,7 +11,7 @@ npm install -g hexo-cli && npm install
 ## 寫文章
 
 1. 在 `source/_posts/` 新增 `<檔名>.md`，檔名就是網址：`https://blog.johnwu.cc/article/<檔名>.html`。
-2. 封面圖比例 40:21（例：800 x 420 px），放 `source/images/b/`；截圖放 `source/images/a/`。
+2. 封面圖比例 40:21（例：800 x 420 px），放 `source/images/b/`，放好後跑 `npm run images` 產生同名 `.avif`；截圖放 `source/images/a/`。
 3. 格式與語氣照 `skills/README.md`、`skills/tone.md`。
 4. `npm start` 本機預覽（含草稿），預設網址 <http://localhost:4000>。
 
@@ -39,6 +39,7 @@ gh api repos/johnwu1114/blog-johnwu-cc/pages --jq .status
 | `npm start` | 本機預覽，含草稿（`_config.local.yml`） |
 | `npm run preview` | 用正式設定預覽，含壓縮（`_config.release.yml`） |
 | `npm run watch` | 監聽主題 JS 變更，搭配 hexo server 使用 |
+| `npm run images` | 用 macOS `sips` 替 `source/images/b/` 產生同名 `.avif`，只補缺少或過期的 |
 
 ## 目錄
 

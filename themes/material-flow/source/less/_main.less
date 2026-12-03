@@ -114,15 +114,15 @@
                 }
             }
             time {
-                color: lighten(@grey-color, 20%);
+                color: darken(@grey-color, 6%);
             }
             .info {
                 margin: 0 5px;
                 display: inline-block;
                 font-size: .75rem;
-                color: lighten(@grey-color, 20%);
+                color: darken(@grey-color, 6%);
                 span {
-                    color: lighten(@grey-color, 20%);
+                    color: darken(@grey-color, 6%);
                 }
                 .pageviews {
                     display: inline-block;
@@ -143,6 +143,7 @@
             width:~"calc(100% + 3 * @{gap})";
         }
         img {
+            height: auto;
             max-width: 100%;
         }
     }

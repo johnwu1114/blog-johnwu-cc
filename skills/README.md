@@ -73,7 +73,7 @@ featured_image: /images/b/<編號>.png
 - 範例精簡且可執行，重點在下方補充說明。
 
 ## Images
-- 新文章的主圖（封面）放 `/images/b/`，比例 40:21（例：800 x 420 px）；截圖使用 `/images/a/`。
+- 新文章的主圖（封面）放 `/images/b/`，比例 40:21（例：800 x 420 px），放好後跑 `npm run images` 產生同名 `.avif`；截圖使用 `/images/a/`。
 - Alt text 以標題或截圖描述為主。
 - UI/工具教學需補 `執行結果` 截圖。
 

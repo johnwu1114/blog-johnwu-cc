@@ -6,7 +6,8 @@
     "start": "webpack -d&&hexo server --config _config.yml,_config.links.yml,_config.local.yml",
     "preview": "webpack -p&&hexo server --config _config.yml,_config.links.yml,_config.release.yml",
     "watch": "webpack -d --watch",
-    "deploy": "webpack -p&&hexo clean&&hexo deploy --generate --config _config.yml,_config.links.yml,_config.release.yml"
+    "deploy": "webpack -p&&hexo clean&&hexo deploy --generate --config _config.yml,_config.links.yml,_config.release.yml",
+    "images": "bash tools/optimize-images.sh"
   },
   "hexo": {
     "version": "8.1.2"

@@ -4,14 +4,15 @@
     <div class="content notranslate">
         <ul>
             <% config.awards_certs.forEach(function(value, key) {
-                if (value.url && value.image) { %>
+                if (value.url && value.image) {
+                    const image = image_info(value.image); %>
             <li>
                 <label><%= (value.title||"") %></label>
                 <a target="_blank" href="<%= value.url %>">
                     <img src="<%= value.image %>" 
                         title="<%= (value.image_alt || value.title) %>" 
                         alt="<%= (value.image_alt || value.title) %>" 
-                        width="<%= value.width %>" />
+                        <% if (image) { %>width="<%= image.width %>" height="<%= image.height %>"<% } %><% if (value.width) { %> style="width: <%= Number(value.width) %>px"<% } %> />
                 </a>
                 <span><%= (value.summary||"") %></span>
             </li>

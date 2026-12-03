@@ -47,9 +47,9 @@
 			<% } %>
 			<ul class="switcher h-list">
 				<% if (config.google_custom_search === true && page.type !== "search") { %>
-				<li class="s-search"><a itemprop="url" href="javascript:void(0)"><span class="fa fa-search flat-box"></span></a></li>
+				<li class="s-search"><a itemprop="url" href="javascript:void(0)" role="button" aria-label="搜尋"><span class="fa fa-search flat-box"></span></a></li>
 				<% } %>
-				<li class="s-menu"><a itemprop="url" href="javascript:void(0)"><span class="fa fa-bars flat-box"></span></a></li>
+				<li class="s-menu"><a itemprop="url" href="javascript:void(0)" role="button" aria-label="選單"><span class="fa fa-bars flat-box"></span></a></li>
 			</ul>
 		</div>
 		
@@ -59,8 +59,8 @@
 			</span>
 
 			<ul class="switcher h-list">
-				<li class="s-comment"><a itemprop="url" href="javascript:void(0)"><span class="fa fa-comment-o flat-box"></span></a></li>
-				<li class="s-top"><a itemprop="url" href="javascript:void(0)"><span class="fa fa-long-arrow-up flat-box"></span></a></li>
+				<li class="s-comment"><a itemprop="url" href="javascript:void(0)" role="button" aria-label="留言"><span class="fa fa-comment-o flat-box"></span></a></li>
+				<li class="s-top"><a itemprop="url" href="javascript:void(0)" role="button" aria-label="回到頂端"><span class="fa fa-long-arrow-up flat-box"></span></a></li>
 			</ul>
 		</div>
 	</div>

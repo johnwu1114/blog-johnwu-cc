@@ -14,7 +14,7 @@
     <% if (config.social) { %>
       <% config.social.forEach(function(value, key) {
             if (value.url && value.slug) { %>
-        <a itemprop="url" href="<%= value.url %>" class="social <%= value.slug %>"
+        <a itemprop="url" href="<%= value.url %>" class="social <%= value.slug %>" aria-label="<%= ({ github: 'GitHub', linkedin: 'LinkedIn', rss: 'RSS 訂閱' })[value.slug] || value.slug %>"
           target="_blank" rel="external">
           <span class="fa fa-<%= value.slug %>"></span>
         </a>

@@ -18,6 +18,7 @@ Hexo 7 部落格（版本見 `package.json`），文章以繁體中文撰寫，�
 2. 導言後必須插入 `<!-- more -->` 作為摘要斷點。
 3. 檔名就是網址：permalink 為 `article/:title.html`，站內連結寫 `/article/<檔名>.html`。
 4. 封面圖（`featured_image`）比例統一為 **40:21**（例：800 x 420 px），新文章放 `source/images/b/`；截圖放 `source/images/a/`。
+   - 新增或更換 `source/images/b/` 的圖片後跑 `npm run images`，用 macOS `sips` 產生同名 `.avif`（原尺寸；不比原圖小就不保留），連同原圖一起 commit。首頁與文章頁有 AVIF 就用 `<picture>` 優先載入，沒有就退回原圖。
 5. 每篇文章可有同名資源資料夾（已啟用 `post_asset_folder`）。
 6. `default_layout` 是 `draft`：`hexo new` 會把新文章建在 `source/_drafts/`，要發佈的文章放 `source/_posts/`。
 
@@ -40,6 +41,7 @@ npx hexo list page --config _config.yml,_config.links.yml,_config.release.yml > 
 | 本機預覽（含草稿） | `npm start` | `_config.yml`、`_config.links.yml`、`_config.local.yml` |
 | 正式設定預覽（含壓縮） | `npm run preview` | `_config.yml`、`_config.links.yml`、`_config.release.yml` |
 | 監聽 JS 變更（搭配 hexo server） | `npm run watch` | — |
+| 產生封面圖的 AVIF（只補缺少或過期的） | `npm run images` | — |
 | 重產 `docs/`（壓縮＋清除＋產生） | `npm run deploy` | 同正式設定 |
 
 設定檔用途：`_config.yml` 主設定（站台資訊、permalink、外掛）；`_config.links.yml` 獎項認證與友站連結；`_config.release.yml` 啟用壓縮、GA、Facebook SDK；`_config.local.yml` 只有 `render_drafts: true`。

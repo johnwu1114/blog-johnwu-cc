@@ -1,21 +1,45 @@
 <% if(config.facebook_sdk.enable) { %>
-<div id="fb-root"></div>
 <script>
-  window.fbAsyncInit = function() {
-    FB.init({
-      appId            : "<%= config.facebook_sdk.app_id %>",
-      autoLogAppEvents : true,
-      xfbml            : true,
-      version          : "v2.11"
-    });
-  };
+  (function(d) {
+    var components = d.querySelectorAll(".fb-like");
+    if (!components.length) return;
 
-  (function(d, s, id){
-     var js, fjs = d.getElementsByTagName(s)[0];
-     if (d.getElementById(id)) {return;}
-     js = d.createElement(s); js.id = id;
-     js.src = "//connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v2.11&appId=<%= config.facebook_sdk.app_id %>";
-     fjs.parentNode.insertBefore(js, fjs);
-   }(document, "script", "facebook-jssdk"));
+    window.fbAsyncInit = function() {
+      FB.init({
+        appId            : "<%= config.facebook_sdk.app_id %>",
+        autoLogAppEvents : true,
+        xfbml            : true,
+        version          : "v2.11"
+      });
+    };
+
+    function loadFacebook() {
+      if (d.getElementById("facebook-jssdk")) return;
+      var root = d.createElement("div");
+      root.id = "fb-root";
+      d.body.appendChild(root);
+      var js = d.createElement("script");
+      js.id = "facebook-jssdk";
+      js.async = true;
+      js.src = "//connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v2.11&appId=<%= config.facebook_sdk.app_id %>";
+      d.body.appendChild(js);
+    }
+
+    // 元件接近畫面時才下載 SDK；舊瀏覽器保留直接載入行為。
+    if (!("IntersectionObserver" in window)) {
+      loadFacebook();
+      return;
+    }
+    var observer = new IntersectionObserver(function(entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          observer.disconnect();
+          loadFacebook();
+          return;
+        }
+      }
+    }, { rootMargin: "200px" });
+    for (var i = 0; i < components.length; i++) observer.observe(components[i]);
+  })(document);
 </script>
-<%} %>
+<% } %>
