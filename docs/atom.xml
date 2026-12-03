@@ -33,9 +33,9 @@
     <category term="AI" scheme="https://blog.johnwu.cc/categories/ai/"/>
     
     
-    <category term="AI Agent" scheme="https://blog.johnwu.cc/tags/ai-agent/"/>
-    
     <category term="Skills" scheme="https://blog.johnwu.cc/tags/skills/"/>
+    
+    <category term="AI Agent" scheme="https://blog.johnwu.cc/tags/ai-agent/"/>
     
     <category term="AI 導入" scheme="https://blog.johnwu.cc/tags/ai-%E5%B0%8E%E5%85%A5/"/>
     
@@ -64,19 +64,19 @@
     
     <category term="Vibe Coding" scheme="https://blog.johnwu.cc/tags/vibe-coding/"/>
     
-    <category term="Codex" scheme="https://blog.johnwu.cc/tags/codex/"/>
+    <category term="Claude Code" scheme="https://blog.johnwu.cc/tags/claude-code/"/>
     
     <category term="Prompt Engineering" scheme="https://blog.johnwu.cc/tags/prompt-engineering/"/>
     
     <category term="Context Engineering" scheme="https://blog.johnwu.cc/tags/context-engineering/"/>
     
+    <category term="Harness Engineering" scheme="https://blog.johnwu.cc/tags/harness-engineering/"/>
+    
     <category term="AI 工作坊" scheme="https://blog.johnwu.cc/tags/ai-%E5%B7%A5%E4%BD%9C%E5%9D%8A/"/>
     
     <category term="AI Agent" scheme="https://blog.johnwu.cc/tags/ai-agent/"/>
     
-    <category term="Claude Code" scheme="https://blog.johnwu.cc/tags/claude-code/"/>
-    
-    <category term="Harness Engineering" scheme="https://blog.johnwu.cc/tags/harness-engineering/"/>
+    <category term="Codex" scheme="https://blog.johnwu.cc/tags/codex/"/>
     
     <category term="Gemini" scheme="https://blog.johnwu.cc/tags/gemini/"/>
     
@@ -107,9 +107,15 @@
     
     <category term="Vibe Coding" scheme="https://blog.johnwu.cc/tags/vibe-coding/"/>
     
+    <category term="Claude Code" scheme="https://blog.johnwu.cc/tags/claude-code/"/>
+    
     <category term="Prompt Engineering" scheme="https://blog.johnwu.cc/tags/prompt-engineering/"/>
     
     <category term="Context Engineering" scheme="https://blog.johnwu.cc/tags/context-engineering/"/>
+    
+    <category term="Harness Engineering" scheme="https://blog.johnwu.cc/tags/harness-engineering/"/>
+    
+    <category term="Skills" scheme="https://blog.johnwu.cc/tags/skills/"/>
     
     <category term="Superpowers" scheme="https://blog.johnwu.cc/tags/superpowers/"/>
     
@@ -118,12 +124,6 @@
     <category term="AI 工作坊" scheme="https://blog.johnwu.cc/tags/ai-%E5%B7%A5%E4%BD%9C%E5%9D%8A/"/>
     
     <category term="AI Agent" scheme="https://blog.johnwu.cc/tags/ai-agent/"/>
-    
-    <category term="Claude Code" scheme="https://blog.johnwu.cc/tags/claude-code/"/>
-    
-    <category term="Harness Engineering" scheme="https://blog.johnwu.cc/tags/harness-engineering/"/>
-    
-    <category term="Skills" scheme="https://blog.johnwu.cc/tags/skills/"/>
     
   </entry>
   
@@ -146,8 +146,6 @@
     
     <category term="Vibe Coding" scheme="https://blog.johnwu.cc/tags/vibe-coding/"/>
     
-    <category term="Codex" scheme="https://blog.johnwu.cc/tags/codex/"/>
-    
     <category term="Prompt Engineering" scheme="https://blog.johnwu.cc/tags/prompt-engineering/"/>
     
     <category term="Context Engineering" scheme="https://blog.johnwu.cc/tags/context-engineering/"/>
@@ -159,6 +157,8 @@
     <category term="AI 工作坊" scheme="https://blog.johnwu.cc/tags/ai-%E5%B7%A5%E4%BD%9C%E5%9D%8A/"/>
     
     <category term="AI Agent" scheme="https://blog.johnwu.cc/tags/ai-agent/"/>
+    
+    <category term="Codex" scheme="https://blog.johnwu.cc/tags/codex/"/>
     
   </entry>
   
