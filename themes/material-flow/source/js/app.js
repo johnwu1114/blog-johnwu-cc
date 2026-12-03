@@ -138,11 +138,12 @@ addLoadingBarProgress(10);
 	function setButtonKeyboard() {
 		$(document).on("keydown", '.l_header .switcher a[role="button"]', function (e) {
 			if (e.target !== this || e.isDefaultPrevented() || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-			if (e.originalEvent && (e.originalEvent.repeat || e.originalEvent.isComposing)) return;
-			if (e.key === " " || e.key === "Spacebar" || e.keyCode === 32) {
-				e.preventDefault();
-				this.click();
-			}
+			if (!(e.key === " " || e.key === "Spacebar" || e.keyCode === 32)) return;
+			if (e.originalEvent && e.originalEvent.isComposing) return;
+			// 長按時的自動重複只擋捲動、不重複觸發。
+			e.preventDefault();
+			if (e.originalEvent && e.originalEvent.repeat) return;
+			this.click();
 		});
 	}
 
