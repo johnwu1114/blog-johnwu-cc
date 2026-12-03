@@ -2,9 +2,11 @@ var Webpack = require("webpack");
 var MinimizerPlugin = require("minimizer-webpack-plugin");
 var wwwroot = __dirname + "/themes/material-flow/source";
 
-module.exports = {
+module.exports = (env, argv) => ({
     cache: true,
     target: ["web", "es5"],
+    // 維持 webpack 3 `-d` 的 source map；production 不產生
+    devtool: argv.mode === "development" ? "eval-cheap-module-source-map" : false,
     entry: {
         "bundle": [wwwroot + "/js/main.js"]
     },
@@ -22,7 +24,8 @@ module.exports = {
             use: {
                 loader: "babel-loader",
                 options: {
-                    presets: ["@babel/preset-env"]
+                    // 不讀 browserslist 設定，避免外部設定讓產物靜默變成非 ES5
+                    presets: [["@babel/preset-env", { ignoreBrowserslistConfig: true }]]
                 }
             }
         }]
@@ -39,4 +42,4 @@ module.exports = {
             ScrollReveal: wwwroot + "/js/lib/scrollreveal.min.js"
         }),
     ]
-}
+});
