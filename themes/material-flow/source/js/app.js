@@ -7,8 +7,10 @@ addLoadingBarProgress(10);
 
 	function scrolltoElement(elem, correction) {
 		correction = correction || scrollCorrection;
-		var href = decodeURIComponent(elem.getAttribute("href"));
-		const $elem = elem.href ? $(href) : $(elem);
+		// 可接受 jQuery 物件（留言按鈕）、帶 href 的連結（TOC）或一般 DOM 元素
+		const $elem = elem.jquery ? elem
+			: elem.href ? $(decodeURIComponent(elem.getAttribute("href")))
+			: $(elem);
 		$("html, body").animate({
 			"scrollTop": $elem.offset().top - correction
 		}, 400);
