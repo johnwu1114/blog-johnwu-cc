@@ -55,21 +55,24 @@ function imageInfo(url) {
     if (!filename.startsWith(sourceDir + path.sep)) return null;
     cacheKey = filename + "\n" + url;
     const sourceVersion = fileVersion(filename);
+    if (!sourceVersion) {
+      cache.delete(cacheKey);
+      return null;
+    }
     const avifFile = filename.replace(/\.(png|jpe?g)$/i, ".avif");
     const avifVersion = avifFile !== filename ? fileVersion(avifFile) : null;
     const version = sourceVersion + "|" + avifVersion;
     const cached = cache.get(cacheKey);
-    if (sourceVersion && cached && cached.version === version) return cached.result;
+    if (cached && cached.version === version) return cached.result;
     cache.delete(cacheKey);
-    if (!sourceVersion) return null;
     const size = dimensions(fs.readFileSync(filename));
     if (size && size.width > 0 && size.height > 0) {
       result = Object.assign({}, size, {
         avif: avifVersion
           ? url.split(/[?#]/)[0].replace(/\.(png|jpe?g)$/i, ".avif") : null
       });
-      cache.set(cacheKey, { version, result });
     }
+    cache.set(cacheKey, { version, result });
   } catch (error) {
     if (cacheKey) cache.delete(cacheKey);
     // 圖片不是必要依賴；保留原始 img，避免中斷整站產生。

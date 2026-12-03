@@ -136,7 +136,9 @@ addLoadingBarProgress(10);
 	}
 
 	function setButtonKeyboard() {
-		$(document).on("keydown", '[role="button"]', function (e) {
+		$(document).on("keydown", '.l_header .switcher a[role="button"]', function (e) {
+			if (e.target !== this || e.isDefaultPrevented() || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+			if (e.originalEvent && (e.originalEvent.repeat || e.originalEvent.isComposing)) return;
 			if (e.key === " " || e.key === "Spacebar" || e.keyCode === 32) {
 				e.preventDefault();
 				this.click();

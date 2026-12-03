@@ -5,6 +5,10 @@ if ! command -v avifenc > /dev/null 2>&1; then
     echo "需要 avifenc：brew install libavif" >&2
     exit 1
 fi
+if ! command -v python3 > /dev/null 2>&1; then
+    echo "需要 python3：brew install python" >&2
+    exit 1
+fi
 
 repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 image_dir="${repo_dir}/source/images/b"
@@ -21,12 +25,14 @@ while IFS= read -r -d '' source_file; do
     temp_dir="$(mktemp -d "${target_file}.XXXXXX")"
     temp_file="${temp_dir}/image.avif"
     avifenc -q 60 --yuv 444 -s 6 -j all "${source_file}" "${temp_file}" > /dev/null
-    if ! python3 -I -c 'import sys
-with open(sys.argv[1], "rb") as image:
-    header = image.read(4096)
-sys.exit(1 if b"grid" in header or b"clap" in header else 0)
-' "${temp_file}"; then
-        echo "不支援的 AVIF（grid／clap）：${source_file}" >&2
+    check_status=0
+    python3 -I "${repo_dir}/tools/check-avif.py" "${temp_file}" || check_status="${?}"
+    if [[ "${check_status}" -ne 0 ]]; then
+        if [[ "${check_status}" -eq 10 ]]; then
+            echo "不支援的 AVIF（grid／clap）：${source_file}" >&2
+        else
+            echo "AVIF 檢查失敗（exit ${check_status}）：${source_file}" >&2
+        fi
         exit 1
     fi
     source_size="$(wc -c < "${source_file}")"
