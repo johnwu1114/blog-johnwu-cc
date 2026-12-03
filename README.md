@@ -8,6 +8,8 @@
 npm install -g hexo-cli && npm install
 ```
 
+`npm run images` 需要 `avifenc`。請先執行 `brew install libavif`。
+
 ## 寫文章
 
 1. 在 `source/_posts/` 新增 `<檔名>.md`，檔名就是網址：`https://blog.johnwu.cc/article/<檔名>.html`。
@@ -39,7 +41,7 @@ gh api repos/johnwu1114/blog-johnwu-cc/pages --jq .status
 | `npm start` | 本機預覽，含草稿（`_config.local.yml`） |
 | `npm run preview` | 用正式設定預覽，含壓縮（`_config.release.yml`） |
 | `npm run watch` | 監聽主題 JS 變更，搭配 hexo server 使用 |
-| `npm run images` | 用 macOS `sips` 替 `source/images/b/` 產生同名 `.avif`，只補缺少或過期的 |
+| `npm run images` | 用 `avifenc`（需 `brew install libavif`）替 `source/images/b/` 產生同名 `.avif`，只補缺少或過期的 |
 
 ## 目錄
 

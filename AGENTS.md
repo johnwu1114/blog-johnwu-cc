@@ -18,7 +18,7 @@ Hexo 7 部落格（版本見 `package.json`），文章以繁體中文撰寫，�
 2. 導言後必須插入 `<!-- more -->` 作為摘要斷點。
 3. 檔名就是網址：permalink 為 `article/:title.html`，站內連結寫 `/article/<檔名>.html`。
 4. 封面圖（`featured_image`）比例統一為 **40:21**（例：800 x 420 px），新文章放 `source/images/b/`；截圖放 `source/images/a/`。
-   - 新增或更換 `source/images/b/` 的圖片後跑 `npm run images`，用 macOS `sips` 產生同名 `.avif`（原尺寸；不比原圖小就不保留），連同原圖一起 commit。首頁與文章頁有 AVIF 就用 `<picture>` 優先載入，沒有就退回原圖。
+   - 新增或更換 `source/images/b/` 的圖片後跑 `npm run images`，用 `avifenc`（`brew install libavif`）產生同名 `.avif`（原尺寸；不比原圖小就不保留），連同原圖一起 commit。首頁與文章頁有 AVIF 就用 `<picture>` 優先載入，沒有就退回原圖。
 5. 每篇文章可有同名資源資料夾（已啟用 `post_asset_folder`）。
 6. `default_layout` 是 `draft`：`hexo new` 會把新文章建在 `source/_drafts/`，要發佈的文章放 `source/_posts/`。
 
