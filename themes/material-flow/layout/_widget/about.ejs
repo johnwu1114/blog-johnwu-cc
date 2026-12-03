@@ -1,8 +1,8 @@
 <section itemprop="author" itemscope itemtype="https://schema.org/Person"
     class="m_widget about">
-    <% if(config.avatar) { const avatar = image_info(config.avatar); %>
-        <img itemprop="image" class="avatar waves-image" src="<%= url_for(config.avatar) %>" alt="<%= config.avatar %>"<% if (avatar) { %> width="<%= avatar.width %>" height="<%= avatar.height %>"<% } %> />
-    <%} %>
+    <% if(config.avatar) { %>
+        <%- widget_image(url_for(config.avatar), { itemprop: 'image', class: 'avatar waves-image', alt: config.avatar }) %>
+    <% } %>
     <div itemprop="name" class="header fa fa-user notranslate">
         <%= config.author %>
     </div>

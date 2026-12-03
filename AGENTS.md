@@ -22,6 +22,10 @@ Hexo 7 部落格（版本見 `package.json`），文章以繁體中文撰寫，�
 5. 每篇文章可有同名資源資料夾（已啟用 `post_asset_folder`）。
 6. `default_layout` 是 `draft`：`hexo new` 會把新文章建在 `source/_drafts/`，要發佈的文章放 `source/_posts/`。
 
+新增 FontAwesome 圖示後，執行 `npm run fonts` 重產子集字型與 CSS；產站後執行 `npm run fonts:check -- <產出目錄>` 檢查漏字。
+
+更換頭像（`source/images/avatar.png`）或 `_config.links.yml` 的獎項圖片與 `width` 後，也要跑 `npm run images`：它會產生 2 倍顯示寬的獎項縮圖（`source/images/awards/`，原圖不夠大就直接用原圖），並為縮圖、原圖與頭像產生 AVIF，產物一起 commit。
+
 ## 驗證文章能產生
 
 產到暫存目錄，不動 `docs/`。沒有 `node_modules` 時先照〈指令〉安裝。

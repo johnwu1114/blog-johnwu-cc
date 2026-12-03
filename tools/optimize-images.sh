@@ -46,4 +46,8 @@ while IFS= read -r -d '' source_file; do
     fi
     rmdir "${temp_dir}"
     temp_file=""
-done < <(find "${image_dir}" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -print0)
+done < <(
+    find "${image_dir}" "${repo_dir}/source/images/avatar.png" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -print0
+    # 只列設定中實際使用的獎項：足夠小就用原圖，其餘使用已產生的縮圖。
+    node "${repo_dir}/tools/prepare-sidebar-images.mjs" --list-avif-inputs
+)

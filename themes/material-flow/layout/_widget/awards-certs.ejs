@@ -5,14 +5,16 @@
         <ul>
             <% config.awards_certs.forEach(function(value, key) {
                 if (value.url && value.image) {
-                    const image = image_info(value.image); %>
+                    const thumbnail = award_thumbnail(value);
+                    const original = image_info(value.image); %>
             <li>
                 <label><%= (value.title||"") %></label>
                 <a target="_blank" href="<%= value.url %>">
-                    <img src="<%= value.image %>" 
-                        title="<%= (value.image_alt || value.title) %>" 
-                        alt="<%= (value.image_alt || value.title) %>" 
-                        <% if (image) { %>width="<%= image.width %>" height="<%= image.height %>"<% } %><% if (value.width) { %> style="width: <%= Number(value.width) %>px"<% } %> />
+                    <%- widget_image(thumbnail, {
+                        title: value.image_alt || value.title || '',
+                        alt: value.image_alt || value.title || '',
+                        ...(value.width ? { style: 'width: ' + Number(value.width) + 'px' + (original ? '; aspect-ratio: ' + original.width + ' / ' + original.height : '') } : {})
+                    }) %>
                 </a>
                 <span><%= (value.summary||"") %></span>
             </li>

@@ -1,0 +1,156 @@
+{
+  "icons": {
+    "fa-angle-left": "U+F104",
+    "fa-angle-right": "U+F105",
+    "fa-archive": "U+F187",
+    "fa-bars": "U+F0C9",
+    "fa-bookmark": "U+F02E",
+    "fa-certificate": "U+F0A3",
+    "fa-chevron-left": "U+F053",
+    "fa-chevron-right": "U+F054",
+    "fa-comment-o": "U+F0E5",
+    "fa-envelope-o": "U+F003",
+    "fa-exclamation-circle": "U+F06A",
+    "fa-eye": "U+F06E",
+    "fa-facebook": "U+F09A",
+    "fa-github": "U+F09B",
+    "fa-google": "U+F1A0",
+    "fa-history": "U+F1DA",
+    "fa-link": "U+F0C1",
+    "fa-linkedin": "U+F0E1",
+    "fa-list": "U+F03A",
+    "fa-long-arrow-up": "U+F176",
+    "fa-print": "U+F02F",
+    "fa-rss": "U+F09E",
+    "fa-search": "U+F002",
+    "fa-tag": "U+F02B",
+    "fa-tags": "U+F02C",
+    "fa-th": "U+F00A",
+    "fa-twitter": "U+F099",
+    "fa-user": "U+F007",
+    "fa-weibo": "U+F18A"
+  },
+  "spacing": [
+    "U+0020"
+  ],
+  "modifiers": [],
+  "direct": [],
+  "sources": {
+    "fa-angle-left": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/article.ejs"
+    ],
+    "fa-angle-right": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/article.ejs"
+    ],
+    "fa-archive": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/archive.ejs"
+    ],
+    "fa-bars": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/header.ejs"
+    ],
+    "fa-bookmark": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_widget/toc.ejs"
+    ],
+    "fa-certificate": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_widget/awards-certs.ejs"
+    ],
+    "fa-chevron-left": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/pagination.ejs"
+    ],
+    "fa-chevron-right": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/pagination.ejs"
+    ],
+    "fa-comment-o": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/article-header.ejs",
+      "themes/material-flow/layout/_partial/header.ejs"
+    ],
+    "fa-envelope-o": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/social-media-buttons.ejs",
+      "themes/material-flow/source/less/_social-media.less"
+    ],
+    "fa-exclamation-circle": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/error.ejs"
+    ],
+    "fa-eye": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/article-header.ejs"
+    ],
+    "fa-facebook": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/social-media-buttons.ejs",
+      "themes/material-flow/source/less/_social-media.less"
+    ],
+    "fa-github": [
+      "_config.yml"
+    ],
+    "fa-google": [
+      "themes/material-flow/source/less/_social-media.less"
+    ],
+    "fa-history": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_widget/recents.ejs"
+    ],
+    "fa-link": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_widget/links.ejs"
+    ],
+    "fa-linkedin": [
+      "_config.yml"
+    ],
+    "fa-list": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/categories.ejs",
+      "themes/material-flow/layout/category.ejs"
+    ],
+    "fa-long-arrow-up": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/header.ejs"
+    ],
+    "fa-print": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/social-media-buttons.ejs",
+      "themes/material-flow/source/less/_social-media.less"
+    ],
+    "fa-rss": [
+      "_config.yml"
+    ],
+    "fa-search": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/header.ejs",
+      "themes/material-flow/layout/_partial/search.ejs"
+    ],
+    "fa-tag": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/tag.ejs"
+    ],
+    "fa-tags": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_partial/tags.ejs",
+      "themes/material-flow/layout/_widget/tagcloud.ejs"
+    ],
+    "fa-th": [
+      "themes/material-flow/layout/_widget/categories.ejs"
+    ],
+    "fa-twitter": [
+      "themes/material-flow/source/less/_social-media.less"
+    ],
+    "fa-user": [
+      "docs/**/*.html",
+      "themes/material-flow/layout/_widget/about.ejs"
+    ],
+    "fa-weibo": [
+      "themes/material-flow/source/less/_social-media.less"
+    ]
+  }
+}
