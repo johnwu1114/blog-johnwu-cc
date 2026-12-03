@@ -1,1 +1,1 @@
-require("./lib/waves.min.js"),require("./lib/scrollreveal.min.js"),require("./lib/jquery-2.2.4.min.js"),require("./lib/jquery.fitvids.js"),require("./app.js");
+require("./lib/waves.min.js"),require("./lib/scrollreveal.min.js"),require("./lib/jquery-2.2.4.min.js"),require("./lib/jquery.fitvids.js"),window.runAfterPageLoad=function(e){function i(){window.requestIdleCallback?window.requestIdleCallback(e,{timeout:2e3}):setTimeout(e,0)}"complete"===document.readyState?i():window.addEventListener("load",i,{once:!0})},require("./app.js");
